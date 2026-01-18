@@ -1,5 +1,5 @@
 # ⚠️ IMPORTANT: THIS SERVICE HAS BEEN ARCHIVED AND MOVED ⚠️
-# Please go to: https://github.com/SovaNetwork/utxo-tracing
+# Please go to: https://github.com/sovafoundation/utxo-tracing
 
 # Bitcoin UTXO Indexer
 
